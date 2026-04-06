@@ -1,0 +1,184 @@
+quiz-platform/
+├─ frontend/
+│  ├─ public/
+│  ├─ src/
+│  │  ├─ assets/
+│  │  ├─ components/backend/
+├─ src/
+│  ├─ config/
+│  │  ├─ db.js
+│  │  ├─ env.js
+│  │  └─ passport.js
+│  │
+│  ├─ controllers/
+│  │  ├─ auth.controller.js
+│  │  ├─ quiz.controller.js
+│  │  ├─ question.controller.js
+│  │  └─ result.controller.js
+│  │
+│  ├─ routes/
+│  │  ├─ auth.routes.js
+│  │  ├─ quiz.routes.js
+│  │  ├─ question.routes.js
+│  │  └─ result.routes.js
+│  │
+│  ├─ models/
+│  │  ├─ user.model.js
+│  │  ├─ quiz.model.js
+│  │  ├─ question.model.js
+│  │  └─ result.model.js
+│  │
+│  ├─ middleware/
+│  │  ├─ auth.middleware.js
+│  │  ├─ role.middleware.js
+│  │  ├─ error.middleware.js
+│  │  └─ validate.middleware.js
+│  │
+│  ├─ services/
+│  │  ├─ auth.service.js
+│  │  ├─ quiz.service.js
+│  │  ├─ question.service.js
+│  │  └─ result.service.js
+│  │
+│  ├─ validators/
+│  │  ├─ auth.validator.js
+│  │  ├─ quiz.validator.js
+│  │  └─ question.validator.js
+│  │
+│  ├─ utils/
+│  │  ├─ jwt.js
+│  │  ├─ hash.js
+│  │  ├─ logger.js
+│  │  └─ response.js
+│  │
+│  ├─ app.js
+│  └─ server.js
+│
+├─ .env
+├─ package.json
+└─ README.mdbackend/
+├─ src/
+│  ├─ config/
+│  │  ├─ db.js
+│  │  ├─ env.js
+│  │  └─ passport.js
+│  │
+│  ├─ controllers/
+│  │  ├─ auth.controller.js
+│  │  ├─ quiz.controller.js
+│  │  ├─ question.controller.js
+│  │  └─ result.controller.js
+│  │
+│  ├─ routes/
+│  │  ├─ auth.routes.js
+│  │  ├─ quiz.routes.js
+│  │  ├─ question.routes.js
+│  │  └─ result.routes.js
+│  │
+│  ├─ models/
+│  │  ├─ user.model.js
+│  │  ├─ quiz.model.js
+│  │  ├─ question.model.js
+│  │  └─ result.model.js
+│  │
+│  ├─ middleware/
+│  │  ├─ auth.middleware.js
+│  │  ├─ role.middleware.js
+│  │  ├─ error.middleware.js
+│  │  └─ validate.middleware.js
+│  │
+│  ├─ services/
+│  │  ├─ auth.service.js
+│  │  ├─ quiz.service.js
+│  │  ├─ question.service.js
+│  │  └─ result.service.js
+│  │
+│  ├─ validators/
+│  │  ├─ auth.validator.js
+│  │  ├─ quiz.validator.js
+│  │  └─ question.validator.js
+│  │
+│  ├─ utils/
+│  │  ├─ jwt.js
+│  │  ├─ hash.js
+│  │  ├─ logger.js
+│  │  └─ response.js
+│  │
+│  ├─ app.js
+│  └─ server.js
+│
+├─ .env
+├─ package.json
+└─ README.md
+│  │  │  ├─ common/
+│  │  │  ├─ quiz/
+│  │  │  ├─ auth/
+│  │  │  └─ layout/
+│  │  ├─ pages/
+│  │  │  ├─ Login/
+│  │  │  ├─ Register/
+│  │  │  ├─ Student/
+│  │  │  │  ├─ Dashboard/
+│  │  │  │  ├─ QuizAttempt/
+│  │  │  │  ├─ Results/
+│  │  │  │  └─ History/
+│  │  │  └─ Teacher/
+│  │  │     ├─ Dashboard/
+│  │  │     ├─ QuizBuilder/
+│  │  │     ├─ QuizList/
+│  │  │     └─ Analytics/
+│  │  ├─ routes/
+│  │  ├─ services/
+│  │  │  ├─ api.js
+│  │  │  ├─ authService.js
+│  │  │  ├─ quizService.js
+│  │  │  └─ resultService.js
+│  │  ├─ store/
+│  │  ├─ hooks/
+│  │  ├─ utils/
+│  │  ├─ context/
+│  │  ├─ App.jsx
+│  │  └─ main.jsx
+│  ├─ .env
+│  └─ package.json
+│
+├─ backend/
+│  ├─ src/
+│  │  ├─ config/
+│  │  │  ├─ db.js
+│  │  │  └─ env.js
+│  │  ├─ models/
+│  │  │  ├─ User.js
+│  │  │  ├─ Quiz.js
+│  │  │  ├─ Question.js
+│  │  │  ├─ Attempt.js
+│  │  │  └─ Leaderboard.js
+│  │  ├─ controllers/
+│  │  │  ├─ authController.js
+│  │  │  ├─ quizController.js
+│  │  │  ├─ attemptController.js
+│  │  │  ├─ resultController.js
+│  │  │  └─ leaderboardController.js
+│  │  ├─ routes/
+│  │  │  ├─ authRoutes.js
+│  │  │  ├─ quizRoutes.js
+│  │  │  ├─ attemptRoutes.js
+│  │  │  ├─ resultRoutes.js
+│  │  │  └─ leaderboardRoutes.js
+│  │  ├─ middleware/
+│  │  │  ├─ authMiddleware.js
+│  │  │  ├─ roleMiddleware.js
+│  │  │  ├─ errorMiddleware.js
+│  │  │  └─ validationMiddleware.js
+│  │  ├─ services/
+│  │  │  ├─ scoringService.js
+│  │  │  ├─ leaderboardService.js
+│  │  │  └─ quizService.js
+│  │  ├─ validators/
+│  │  ├─ utils/
+│  │  ├─ app.js
+│  │  └─ server.js
+│  ├─ .env
+│  └─ package.json
+│
+└─ README.md
